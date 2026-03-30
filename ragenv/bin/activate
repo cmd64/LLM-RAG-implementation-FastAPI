@@ -37,7 +37,7 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
-VIRTUAL_ENV="/Users/anarojo/RAG-with-Langchain-and-FastAPI/ragenv"
+VIRTUAL_ENV="/Users/cmd64/RAG-with-Langchain-and-FastAPI/ragenv"
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"
